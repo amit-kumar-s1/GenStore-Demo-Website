@@ -1,0 +1,204 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    border-top: 1px solid #0046FF;
+    width: 100%;
+    margin: 0;
+    background-color: #FEEE91;
+    font-family: "Source Sans Pro",sans-serif;
+}
+
+h1{
+    text-align: center;
+    color: #2E312F;
+}
+
+#divh1{
+    background-color: #FFC400;
+    position: relative;
+    padding: 5px;
+    margin: auto;
+}
+
+
+.GenstoreLogo{
+    background-image: url("GenStore_Official_Logo_Design-removebg-preview.png");
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: block;
+    margin: 10px auto;
+}
+
+
+#divNav{
+    padding: 5px;
+    margin: auto;
+    background-color: #F5AD18;
+    text-align: right;
+}
+
+nav{
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+
+nav a{
+    text-decoration: none;
+    color: #703B3B;
+    padding: 10px 10px;
+}
+
+nav a:hover{
+    color: #0046FF;
+}
+
+hr{
+    background-color: #0046FF;
+    height: 1px;
+    border: none;
+}
+
+footer div div ul li a,p a{
+    text-decoration: none;
+    color: #2E312F;
+}
+
+footer div div h3,h2{
+    color: #EE6055;
+}
+
+#loginformh2,
+#ForgetPassH2{
+    text-align: center;
+    margin-top: 60px;
+    font-weight: bold;
+}
+
+#loginformh2{
+    color: #EE6055;
+}
+
+#ForgetPassH2{
+    color: black;
+}
+
+
+form fieldset,
+.SignUpFieldset,
+.ForgetPassFieldset{
+    background-color:#E9D484;
+    border: none;
+    border-radius: 20px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: -1px 3px 3px 3px rgb(0, 0, 0.2);
+}
+
+
+form fieldset div,
+.SignUpDiv,
+.ForgetPassDiv{
+    background-color:#F9E7B2 ;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 50px;
+    box-shadow: -0.5px 0.5px 0.5px 0.5px rgb(16, 145, 68);
+}
+
+
+form fieldset div input,
+.SignUpInput,
+.ForgetPassInput{
+    border:1px solid #2E312F;
+    font-size: 16px;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    display: block;
+    margin: auto;
+    text-align: center;
+    border-radius: 20px;
+}
+
+
+form fieldset p {
+    text-decoration: underline;
+    text-align: center; 
+}
+
+
+form fieldset button,
+.SignUpButton,
+.ForgetPassButton{
+    display: block;
+    margin: 40px auto;
+    padding: 10px 25px;
+    border: 0.5px solid rgb(234, 31, 31);
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Inter",sans-serif;
+    font-weight: 600;
+}
+
+form fieldset button{
+    background-color: #F1F3E0;
+}
+
+.SignUpButton{
+    background-color: #DDC57A;
+}
+
+.ForgetPassButton{
+    background-color: #DDC57A;
+}
+
+form fieldset button:hover{
+    background-color: #8BAE66 ;
+    color: whitesmoke;
+}
+
+
+@media (max-width: 768px){
+
+    #divNav{
+        text-align: center;
+    }
+
+    nav a{
+        display: block;
+        padding: 8px;
+    }
+
+    .GenstoreLogo{
+        width: 70px;
+        height: 70px;
+    }
+
+    form fieldset,
+    .SignUpFieldset,
+    .ForgetPassFieldset{
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    form fieldset div,
+    .SignUpDiv,
+    .ForgetPassDiv{
+        margin: 10px;
+        padding: 10px;
+    }
+
+    form fieldset div input,
+    .SignUpInput,
+    .ForgetPassInput{
+        width: 100%;
+        padding: 10px;
+    }
+}
